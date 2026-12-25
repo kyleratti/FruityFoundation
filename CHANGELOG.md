@@ -1,4 +1,7 @@
 Changelog
+<a name="4.0.1"></a>
+## [4.0.1](https://www.github.com/kyleratti/FruityFoundation/releases/tag/v4.0.1) (2026-12-25)
+
 <a name="4.0.0"></a>
 ## [4.0.0](https://www.github.com/kyleratti/FruityFoundation/releases/tag/v4.0.0) (2026-10-24)
 
